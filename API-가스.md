@@ -19,12 +19,12 @@
             {
             	"success": "Boolean",
             	"data" : {
-                     accumulatedMonthUsage: "Integer",
-                     previousMonthUsage: "Integer",
-                     checkedUsage: "Integer",
-                     currentMonthUsage: "Integer",
-                     unitEnergy: "Integer",
-                     usedEnergy: "Integer"
+                     "accumulatedMonthUsage": "Integer", // 당월지침
+                     "previousMonthUsage": "Integer", // 전월지침
+                     "checkedUsage": "Integer", // 검침량
+                     "currentMonthUsage": "Integer", // 당월 사용량
+                     "unitEnergy": "Integer", // 단위 열량
+                     "usedEnergy": "Integer" // 사용 열량
             	}, 
             	"message": "전기 고지서 데이터 인식 및 저장 성공",
                 "error": null
@@ -40,12 +40,12 @@
             
             ```json
             {
-                 accumulatedMonthUsage: "Integer",
-                 previousMonthUsage: "Integer",
-                 checkedUsage: "Integer",
-                 currentMonthUsage: "Integer",
-                 unitEnergy: "Integer",
-                 usedEnergy: "Integer"
+                 "accumulatedMonthUsage": "Integer", // 당월지침
+                 "previousMonthUsage": "Integer", // 전월지침
+                 "checkedUsage": "Integer", // 검침량
+                 "currentMonthUsage": "Integer", // 당월 사용량
+                 "unitEnergy": "Integer", // 단위 열량
+                 "usedEnergy": "Integer" // 사용 열량
             }
             ```
             
@@ -69,12 +69,12 @@
             
             ```json
             {
-                 accumulatedMonthUsage: "Integer",
-                 previousMonthUsage: "Integer",
-                 checkedUsage: "Integer",
-                 currentMonthUsage: "Integer",
-                 unitEnergy: "Integer",
-                 usedEnergy: "Integer"
+                 "accumulatedMonthUsage": "Integer", // 당월지침
+                 "previousMonthUsage": "Integer", // 전월지침
+                 "checkedUsage": "Integer", // 검침량
+                 "currentMonthUsage": "Integer", // 당월 사용량
+                 "unitEnergy": "Integer", // 단위 열량
+                 "usedEnergy": "Integer" // 사용 열량
             }
             ```
             
