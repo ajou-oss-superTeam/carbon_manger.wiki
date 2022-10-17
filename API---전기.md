@@ -46,10 +46,9 @@
             ```
 
 2. 이미지 인식 후 유저가 값 수정하기
-    1. id 추가, 날짜는 수정 안한대서 제거함
     - PUT
     - /api/image/electricity/{electricityId}/edit
-    - Request
+        - Request
     
     ```json
     {
@@ -70,7 +69,7 @@
     }
     ```
     
-    - Response
+        - Response
     
     ```json
     {
