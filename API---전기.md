@@ -88,7 +88,6 @@
             
             ```json
             {
-
             	"email": "String",
             	"year" : "Integer",
             	"month" : "Integer",
@@ -105,7 +104,6 @@
                 "currMonthUsage" : "Integer", // 당월 사용량
                 "preMonthUsage" : "Integer", // 전월 사용량
                 "lastYearUsage" : "Integer" // 전년동월 사용량
-
             }
             ```
             
