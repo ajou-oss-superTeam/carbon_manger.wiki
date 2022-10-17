@@ -19,24 +19,13 @@
             {
             	"success": "Boolean",
             	"data" : {
-                    "id" : "Long",
-                    "demandCharge" : "Integer", // 기본요금
-                    "energyCharge" : "Integer", // 전력량요금
-                    "environmentCharge" : "Integer", // 기후환경요금
-                    "fuelAdjustmentRate" : "Integer", // 연료비조정액
-                    "elecChargeSum" : "Integer", // 전기요금계
-                    "vat" : "Integer", // 부가가치세
-                    "elecFund" : "Integer", // 전력기금
-                    "roundDown" : "Integer", // 월단위절사
-                    "totalbyCurrMonth" : "Integer", // 당월요금계
-                    "tvSubscriptionFee" : "Integer", // TV 수신료
-                    "currMonthUsage" : "Integer", // 당월 사용량
-                    "preMonthUsage" : "Integer", // 전월 사용량
-                    "lastYearUsage" : "Integer", // 전년동월 사용량
-            		"totalPrice" : "Integer", // 총전기요금
-            		"created_date" : "date", 
-            		"modified_date": "date"
-            	    }, 
+                     accumulatedMonthUsage: "Integer",
+                     previousMonthUsage: "Integer",
+                     checkedUsage: "Integer",
+                     currentMonthUsage: "Integer",
+                     unitEnergy: "Integer",
+                     usedEnergy: "Integer"
+            	}, 
             	"message": "전기 고지서 데이터 인식 및 저장 성공",
                 "error": null
             }
@@ -51,20 +40,12 @@
             
             ```json
             {
-                "id" : "Long",
-                "demandCharge" : "Integer", // 기본요금
-                "energyCharge" : "Integer", // 전력량요금
-                "environmentCharge" : "Integer", // 기후환경요금
-                "fuelAdjustmentRate" : "Integer", // 연료비조정액
-                "elecChargeSum" : "Integer", // 전기요금계
-                "vat" : "Integer", // 부가가치세
-                "elecFund" : "Integer", // 전력기금
-                "roundDown" : "Integer", // 월단위절사
-                "totalbyCurrMonth" : "Integer", // 당월요금계
-                "tvSubscriptionFee" : "Integer", // TV 수신료
-                "currMonthUsage" : "Integer", // 당월 사용량
-                "preMonthUsage" : "Integer", // 전월 사용량
-                "lastYearUsage" : "Integer" // 전년동월 사용량
+                 accumulatedMonthUsage: "Integer",
+                 previousMonthUsage: "Integer",
+                 checkedUsage: "Integer",
+                 currentMonthUsage: "Integer",
+                 unitEnergy: "Integer",
+                 usedEnergy: "Integer"
             }
             ```
             
@@ -88,22 +69,12 @@
             
             ```json
             {
-            	"email": "String",
-            	"year" : "Integer",
-            	"month" : "Integer",
-            	"demandCharge" : "Integer", // 기본요금
-                "energyCharge" : "Integer", // 전력량요금
-                "environmentCharge" : "Integer", // 기후환경요금
-                "fuelAdjustmentRate" : "Integer", // 연료비조정액
-                "elecChargeSum" : "Integer", // 전기요금계
-                "vat" : "Integer", // 부가가치세
-                "elecFund" : "Integer", // 전력기금
-                "roundDown" : "Integer", // 월단위절사
-                "totalbyCurrMonth" : "Integer", // 당월요금계
-                "tvSubscriptionFee" : "Integer", // TV 수신료
-                "currMonthUsage" : "Integer", // 당월 사용량
-                "preMonthUsage" : "Integer", // 전월 사용량
-                "lastYearUsage" : "Integer" // 전년동월 사용량
+                 accumulatedMonthUsage: "Integer",
+                 previousMonthUsage: "Integer",
+                 checkedUsage: "Integer",
+                 currentMonthUsage: "Integer",
+                 unitEnergy: "Integer",
+                 usedEnergy: "Integer"
             }
             ```
             
